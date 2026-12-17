@@ -172,7 +172,7 @@ The `Syscalls` folder has raw system call programs (write, getpid, open/read/clo
 
 ## SIMD: AVX and NEON
 
-Start with [Examples/SIMD](Examples/SIMD/README.md): matching vector-add, dot-product, and integer-sum examples for x86-64 AVX/AVX2 (NASM) and ARM64 NEON (Clang/GNU assembly), with build, debugger, and result-checking instructions for macOS, Windows, and Linux. NASM is an x86 assembler; NEON uses the ARM64 assembler. The original six [x86 extension examples](Examples/AVX/README.md) remain available as supplementary material.
+Start with [Examples/SIMD](Examples/SIMD/README.md): matching vector-add, dot-product, and integer-sum examples for x86-64 AVX/AVX2 (NASM) and ARM64 NEON (Clang/GNU assembly), with build, debugger, and result-checking instructions for macOS, Windows, and Linux. NASM is an x86 assembler; NEON uses the ARM64 assembler. [Examples/AVX](Examples/AVX/README.md) has the supplementary programs: six x86-64 extension examples (SSE, AVX, FMA, AVX2, CPUID detection, AVX-512, in NASM; Linux, macOS Intel, Windows x64) and seven ARM64 ones (NEON, feature detection, SVE, in GNU-syntax assembly; Linux, macOS Apple Silicon, Windows on Arm), all using the template's io library.
 
 ## Setup: choose install and project folders
 
