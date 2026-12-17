@@ -1,5 +1,7 @@
 # SIMD examples: x86-64 AVX (NASM) and ARM64 NEON (GNU as)
 
+For the main **SIMD: AVX and NEON** section (matched examples, automated checks, cross-platform debugging) start at [Examples/SIMD](../SIMD/README.md). This folder is the supplement: more extensions (FMA, AVX-512, SVE, feature detection) and the template-library versions.
+
 Vector instructions on the two CPU families the template covers, as small programs that print their result and the value they should print.
 
 | Folder | CPU | Assembler | Platforms |

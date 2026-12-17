@@ -49,7 +49,7 @@
 
 /* PRINT_INT wN   : print the 32-bit value in register wN in decimal
  * PRINT_STR sym  : print the zero-terminated string at label sym
- * PRINT_FLOAT    : print the double in d0 (the library keeps d0 intact, but only if it is the asm one)
+ * PRINT_FLOAT    : print the double in d0 (it may be clobbered afterwards: reload it if you need it again)
  * PRINT_NL       : print a newline */
 .macro PRINT_INT reg
     mov  w0, \reg
