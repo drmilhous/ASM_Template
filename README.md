@@ -191,3 +191,7 @@ The locations are stored in the variables `ASM_TEMPLATE_HOME` and `ASM_PROJECTS`
 ## Instruction patterns for reverse engineering
 
 [Examples/RE_Instructions](Examples/RE_Instructions/README.md) contains six paired NASM/ARM64 examples for width and conditions, bits and endianness, scalar floating point, atomic increments, vector rearrangement, and compiler arithmetic patterns. Each uses `.data` arrays, `asm_main` calling a separate operation, visible inputs/outputs, and independent reference checks. The guide includes Windows/macOS/Linux build and debugging commands plus an O0/O2 compiler-inspection fixture.
+
+## Lists and hash maps
+
+[Examples/DataStructures](Examples/DataStructures/README.md) adds a list and a string-keyed hash map two ways: `c/` is a small C library (`ds.h`/`ds.c`) that assembly calls like any C function, and `asm/` builds a linked list and a hash map in pure assembly (NASM x86-64 and GNU-syntax ARM64, no malloc) so you can see the node layouts and the hash loop. Both print the same demo output.
